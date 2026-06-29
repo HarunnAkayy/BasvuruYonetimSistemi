@@ -1,0 +1,47 @@
+2026-06-27 17:33:41.051 +03 [16620] LOG:  starting PostgreSQL 16.14, compiled by Visual C++ build 1944, 64-bit
+2026-06-27 17:33:41.054 +03 [16620] LOG:  listening on IPv6 address "::1", port 5432
+2026-06-27 17:33:41.054 +03 [16620] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-27 17:33:41.085 +03 [16560] LOG:  database system was shut down at 2026-06-27 17:33:03 +03
+2026-06-27 17:33:41.097 +03 [16620] LOG:  database system is ready to accept connections
+2026-06-27 17:34:05.945 +03 [29316] LOG:  could not receive data from client: unrecognized winsock error 10054
+2026-06-27 17:38:41.093 +03 [5768] LOG:  checkpoint starting: time
+2026-06-27 17:40:37.383 +03 [5768] LOG:  checkpoint complete: wrote 1063 buffers (6.5%); 0 WAL file(s) added, 0 removed, 0 recycled; write=115.620 s, sync=0.650 s, total=116.290 s; sync files=341, longest=0.004 s, average=0.002 s; distance=4964 kB, estimate=4964 kB; lsn=0/1A49398, redo lsn=0/1A47248
+2026-06-27 17:43:41.410 +03 [5768] LOG:  checkpoint starting: time
+2026-06-27 17:43:43.386 +03 [5768] LOG:  checkpoint complete: wrote 18 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.914 s, sync=0.035 s, total=1.976 s; sync files=15, longest=0.004 s, average=0.003 s; distance=9 kB, estimate=4468 kB; lsn=0/1A49858, redo lsn=0/1A49820
+2026-06-27 17:53:41.388 +03 [5768] LOG:  checkpoint starting: time
+2026-06-27 17:53:42.604 +03 [5768] LOG:  checkpoint complete: wrote 12 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.173 s, sync=0.027 s, total=1.217 s; sync files=12, longest=0.003 s, average=0.003 s; distance=12 kB, estimate=4022 kB; lsn=0/1A4CB00, redo lsn=0/1A4CAC8
+2026-06-27 18:23:41.636 +03 [5768] LOG:  checkpoint starting: time
+2026-06-27 18:23:42.793 +03 [5768] LOG:  checkpoint complete: wrote 11 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.098 s, sync=0.030 s, total=1.160 s; sync files=11, longest=0.005 s, average=0.003 s; distance=9 kB, estimate=3621 kB; lsn=0/1A4EFE8, redo lsn=0/1A4EFB0
+2026-06-28 14:24:04.501 +03 [16620] LOG:  server process (PID 32504) was terminated by exception 0xC000026B
+2026-06-28 14:24:04.501 +03 [16620] HINT:  See C include file "ntstatus.h" for a description of the hexadecimal value.
+2026-06-28 14:24:04.502 +03 [16620] LOG:  terminating any other active server processes
+2026-06-28 14:24:04.513 +03 [16620] LOG:  all server processes terminated; reinitializing
+2026-06-28 14:24:04.541 +03 [16620] LOG:  shutting down due to startup process failure
+2026-06-28 14:24:04.543 +03 [16620] LOG:  database system is shut down
+2026-06-28 22:08:32.863 +03 [34380] LOG:  starting PostgreSQL 16.14, compiled by Visual C++ build 1944, 64-bit
+2026-06-28 22:08:32.870 +03 [34380] LOG:  listening on IPv6 address "::1", port 5432
+2026-06-28 22:08:32.870 +03 [34380] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-06-28 22:08:32.973 +03 [41772] LOG:  database system was interrupted; last known up at 2026-06-27 18:23:42 +03
+2026-06-28 22:08:42.939 +03 [41772] LOG:  could not open file "./server.log": sharing violation
+2026-06-28 22:08:42.939 +03 [41772] DETAIL:  Continuing to retry for 30 seconds.
+2026-06-28 22:08:42.939 +03 [41772] HINT:  You might have antivirus, backup, or similar software interfering with the database system.
+2026-06-28 22:09:09.804 +03 [41772] LOG:  syncing data directory (fsync), elapsed time: 36.82 s, current path: .
+2026-06-28 22:09:09.807 +03 [41772] LOG:  database system was not properly shut down; automatic recovery in progress
+2026-06-28 22:09:09.822 +03 [41772] LOG:  redo starts at 0/1A4EFB0
+2026-06-28 22:09:09.822 +03 [41772] LOG:  invalid record length at 0/1A4F098: expected at least 24, got 0
+2026-06-28 22:09:09.822 +03 [41772] LOG:  redo done at 0/1A4F060 system usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s
+2026-06-28 22:09:09.832 +03 [45968] LOG:  checkpoint starting: end-of-recovery immediate wait
+2026-06-28 22:09:09.866 +03 [45968] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.006 s, sync=0.007 s, total=0.037 s; sync files=2, longest=0.004 s, average=0.004 s; distance=0 kB, estimate=0 kB; lsn=0/1A4F098, redo lsn=0/1A4F098
+2026-06-28 22:09:09.898 +03 [34380] LOG:  database system is ready to accept connections
+2026-06-28 22:14:09.862 +03 [45968] LOG:  checkpoint starting: time
+2026-06-28 22:14:11.450 +03 [45968] LOG:  checkpoint complete: wrote 15 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.501 s, sync=0.044 s, total=1.588 s; sync files=14, longest=0.007 s, average=0.004 s; distance=12 kB, estimate=12 kB; lsn=0/1A52370, redo lsn=0/1A52338
+2026-06-28 22:19:09.465 +03 [45968] LOG:  checkpoint starting: time
+2026-06-28 22:19:10.584 +03 [45968] LOG:  checkpoint complete: wrote 11 buffers (0.1%); 0 WAL file(s) added, 0 removed, 0 recycled; write=1.046 s, sync=0.051 s, total=1.119 s; sync files=11, longest=0.025 s, average=0.005 s; distance=11 kB, estimate=12 kB; lsn=0/1A55258, redo lsn=0/1A55220
+2026-06-28 22:21:14.132 +03 [34380] LOG:  received fast shutdown request
+2026-06-28 22:21:14.137 +03 [34380] LOG:  aborting any active transactions
+2026-06-28 22:21:14.140 +03 [31376] ERROR:  canceling statement due to user request
+2026-06-28 22:21:14.146 +03 [34380] LOG:  background worker "logical replication launcher" (PID 31376) exited with exit code 1
+2026-06-28 22:21:14.146 +03 [45968] LOG:  shutting down
+2026-06-28 22:21:14.149 +03 [45968] LOG:  checkpoint starting: shutdown immediate
+2026-06-28 22:21:14.167 +03 [45968] LOG:  checkpoint complete: wrote 0 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.021 s; sync files=0, longest=0.000 s, average=0.000 s; distance=0 kB, estimate=11 kB; lsn=0/1A55308, redo lsn=0/1A55308
+2026-06-28 22:21:14.180 +03 [34380] LOG:  database system is shut down

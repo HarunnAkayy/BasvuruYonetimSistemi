@@ -1,0 +1,9 @@
+##logs/
+*.user
+*.suo
+bin/
+obj/
+.vs/
+node_modules/
+dist/
+.env.local
